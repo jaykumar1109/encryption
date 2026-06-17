@@ -1,0 +1,14 @@
+[Unit]
+Description=LUKS Radio Receiver Decryption Daemon
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/pi123/encryption
+ExecStart=/usr/bin/python3 -u -c "import receiver_daemon; receiver_daemon.main()"
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
