@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Cython generated C files
+receiver_daemon.c
+encryption.c.bak
+encryption.bak
+
+# OS files
+.DS_Store
+Thumbs.db
